@@ -10,7 +10,11 @@ BBOX = "41.15,69.05,41.45,69.45"  # Tashkent
 OUT = os.path.dirname(os.path.abspath(__file__)) + "/.."
 TODAY = datetime.date.today().isoisoformat() if hasattr(datetime.date, 'isoisoformat') else datetime.date.today().isoformat()
 
-OVERPASS = "https://overpass-api.de/api/interpreter"
+OVERPASS_MIRRORS = [
+    "https://overpass-api.de/api/interpreter",
+    "https://overpass.kumi.systems/api/interpreter",
+    "https://overpass.private.coffee/api/interpreter",
+]
 
 VERTICALS = {
     "barbershops": 'node["shop"="hairdresser"](B);node["name"~"barber|барбер|Барбер"](B);',
@@ -26,7 +30,20 @@ def fetch(url, data=None):
 
 def scrape_vertical(name, body_q):
     q = ('[out:json][timeout:120];(' + body_q.replace("B", BBOX) + ');out tags center;')
-    raw = fetch(OVERPASS, data=("data=" + urllib.parse.quote(q)).encode())
+    raw = None
+    last_err = None
+    for mirror in OVERPASS_MIRRORS:
+        for attempt in range(2):
+            try:
+                raw = fetch(mirror, data=("data=" + urllib.parse.quote(q)).encode())
+                break
+            except Exception as e:
+                last_err = e
+                time.sleep(5)
+        if raw is not None:
+            break
+    if raw is None:
+        raise last_err
     els = json.loads(raw).get("elements", [])
     rows = []
     seen = set()
