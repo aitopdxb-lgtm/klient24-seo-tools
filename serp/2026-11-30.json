@@ -1,13 +1,21 @@
 {
  "date": "2026-11-30",
- "verticals": {},
+ "verticals": {
+  "barbershops": {
+   "n": 72,
+   "phone_pct": 15,
+   "website_pct": 3,
+   "hours_pct": 25,
+   "instagram_pct": 1
+  }
+ },
  "serp": {
   "Клиент24 Ташкент": {
    "bing": 0,
    "ddg": 0
   },
   "klient24.online": {
-   "bing": 22,
+   "bing": 23,
    "ddg": 5
   },
   "продвижение кафе Ташкент 2ГИС": {
@@ -32,7 +40,6 @@
   }
  },
  "errors": [
-  "scrape barbershops: The read operation timed out",
   "scrape clinics: The read operation timed out",
   "scrape hotels: The read operation timed out",
   "scrape cafes_restaurants: The read operation timed out"
