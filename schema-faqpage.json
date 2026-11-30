@@ -1,0 +1,16 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Сколько стоит продвижение кафе в Ташкенте?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Ваш честный ответ с цифрой в первом предложении." }
+    },
+    {
+      "@type": "Question",
+      "name": "Как быстро появится эффект от заполнения карточки 2GIS?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Ваш ответ: сроки и что именно изменится." }
+    }
+  ]
+}

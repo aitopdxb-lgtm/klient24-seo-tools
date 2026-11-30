@@ -1,0 +1,24 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CafeOrCoffeeShop",
+  "name": "Название вашего заведения",
+  "description": "Короткое описание: кухня, атмосфера, особенность. 1–2 предложения.",
+  "url": "https://ваш-сайт.uz",
+  "telephone": "+998XXXXXXXXX",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Улица, дом",
+    "addressLocality": "Ташкент",
+    "addressCountry": "UZ"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 41.3111, "longitude": 69.2797 },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "09:00", "closes": "23:00"
+  }],
+  "servesCuisine": ["Узбекская", "Европейская"],
+  "acceptsReservations": "True",
+  "sameAs": ["https://t.me/ваш_канал", "https://instagram.com/ваш_аккаунт"]
+}
