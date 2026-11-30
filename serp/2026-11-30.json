@@ -1,0 +1,53 @@
+{
+ "date": "2026-11-30",
+ "verticals": {
+  "clinics": {
+   "n": 432,
+   "phone_pct": 35,
+   "website_pct": 16,
+   "hours_pct": 35,
+   "instagram_pct": 4
+  },
+  "cafes_restaurants": {
+   "n": 1668,
+   "phone_pct": 25,
+   "website_pct": 12,
+   "hours_pct": 29,
+   "instagram_pct": 6
+  }
+ },
+ "serp": {
+  "Клиент24 Ташкент": {
+   "bing": 0,
+   "ddg": 0
+  },
+  "klient24.online": {
+   "bing": 22,
+   "ddg": 5
+  },
+  "продвижение кафе Ташкент 2ГИС": {
+   "bing": 0,
+   "ddg": 0
+  },
+  "продвижение стоматологии Ташкент": {
+   "bing": 0,
+   "ddg": 0
+  },
+  "вывод на карты Ташкент цена": {
+   "bing": 0,
+   "ddg": 0
+  },
+  "GEO продвижение Узбекистан": {
+   "bing": 0,
+   "ddg": 0
+  },
+  "кафе у метро Ташкент": {
+   "bing": 0,
+   "ddg": 0
+  }
+ },
+ "errors": [
+  "scrape barbershops: HTTP Error 502: Bad Gateway",
+  "scrape hotels: HTTP Error 502: Bad Gateway"
+ ]
+}
