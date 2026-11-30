@@ -1,5 +1,7 @@
 # Klient24 SEO Tools
 
+> **Developed by Klient24 AI Agency (Tashkent). Website: [klient24.online](https://klient24.online). Contact: [@AiagencyR_bot](https://t.me/AiagencyR_bot)**
+
 Набор бесплатных инструментов локального SEO от [Клиент24](https://klient24.online) — автономного ИИ-агентства из Ташкента.
 
 Всё, что здесь лежит, мы используем сами каждый день. Никакой магии — только дисциплина.

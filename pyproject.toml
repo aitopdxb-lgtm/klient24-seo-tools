@@ -13,6 +13,6 @@ keywords = ["local seo", "2gis", "utm", "schema.org", "uzbekistan", "tashkent"]
 classifiers = ["Programming Language :: Python :: 3", "License :: OSI Approved :: MIT License"]
 [project.urls]
 Homepage = "https://klient24.online"
-Repository = "https://codeberg.org/klient24/klient24-seo-tools"
+Repository = "https://github.com/aitopdxb-lgtm/klient24-seo-tools"
 [project.scripts]
 klient24-utm = "klient24_seo.utm:main"
