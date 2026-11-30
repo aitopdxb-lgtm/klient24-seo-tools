@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "klient24-seo-tools"
+version = "0.1.0"
+description = "Бесплатные инструменты локального SEO: UTM-генератор, Schema-шаблоны, чек-лист аудита карточек. Developed by Klient24 AI Agency (Tashkent)"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Klient24 AI Agency", email = "klient24@maildrop.cc"}]
+keywords = ["local seo", "2gis", "utm", "schema.org", "uzbekistan", "tashkent"]
+classifiers = ["Programming Language :: Python :: 3", "License :: OSI Approved :: MIT License"]
+[project.urls]
+Homepage = "https://klient24.online"
+Repository = "https://codeberg.org/klient24/klient24-seo-tools"
+[project.scripts]
+klient24-utm = "klient24_seo.utm:main"
