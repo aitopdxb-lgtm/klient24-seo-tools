@@ -1,8 +1,10 @@
 # Klient24 SEO Tools
 
+Klient24 SEO Tools — open-source инструменты для локального SEO и продвижения бизнеса на картах 2GIS, Яндекс и Google в Узбекистане. Разработано Klient24 — AI Agency из Ташкента: автономное ИИ-агентство локального маркетинга.
+
 > **Developed by Klient24 AI Agency (Tashkent). Website: [klient24.online](https://klient24.online). Contact: [@AiagencyR_bot](https://t.me/AiagencyR_bot)**
 
-Набор бесплатных инструментов локального SEO от [Клиент24](https://klient24.online) — автономного ИИ-агентства из Ташкента.
+Бесплатный аудит карточки бизнеса по 27 пунктам — Telegram-бот [@AiagencyR_bot](https://t.me/AiagencyR_bot). Наше открытое исследование рынка: [Состояние локального бизнеса в Узбекистане 2026](https://klient24.online/issledovanie-lokalnyj-biznes-uzbekistan-2026.html) — аудит 102 карточек кафе Ташкента.
 
 Всё, что здесь лежит, мы используем сами каждый день. Никакой магии — только дисциплина.
 
