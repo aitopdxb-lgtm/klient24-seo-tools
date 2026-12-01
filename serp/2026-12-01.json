@@ -8,17 +8,10 @@
    "hours_pct": 25,
    "instagram_pct": 1
   },
-  "clinics": {
-   "n": 432,
-   "phone_pct": 35,
-   "website_pct": 16,
-   "hours_pct": 35,
-   "instagram_pct": 4
-  },
   "hotels": {
-   "n": 295,
-   "phone_pct": 39,
-   "website_pct": 27,
+   "n": 308,
+   "phone_pct": 40,
+   "website_pct": 29,
    "hours_pct": 24,
    "instagram_pct": 6
   },
@@ -36,7 +29,7 @@
    "ddg": 0
   },
   "klient24.online": {
-   "bing": 23,
+   "bing": 21,
    "ddg": 5
   },
   "продвижение кафе Ташкент 2ГИС": {
@@ -60,5 +53,7 @@
    "ddg": 0
   }
  },
- "errors": []
+ "errors": [
+  "scrape clinics: The read operation timed out"
+ ]
 }
