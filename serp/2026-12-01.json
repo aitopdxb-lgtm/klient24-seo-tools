@@ -1,13 +1,6 @@
 {
  "date": "2026-12-01",
  "verticals": {
-  "barbershops": {
-   "n": 72,
-   "phone_pct": 15,
-   "website_pct": 3,
-   "hours_pct": 25,
-   "instagram_pct": 1
-  },
   "hotels": {
    "n": 308,
    "phone_pct": 40,
@@ -29,7 +22,7 @@
    "ddg": 0
   },
   "klient24.online": {
-   "bing": 21,
+   "bing": 23,
    "ddg": 5
   },
   "продвижение кафе Ташкент 2ГИС": {
@@ -54,6 +47,7 @@
   }
  },
  "errors": [
+  "scrape barbershops: The read operation timed out",
   "scrape clinics: The read operation timed out"
  ]
 }
