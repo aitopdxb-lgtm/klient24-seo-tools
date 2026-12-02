@@ -21,13 +21,6 @@
    "website_pct": 29,
    "hours_pct": 24,
    "instagram_pct": 6
-  },
-  "cafes_restaurants": {
-   "n": 1668,
-   "phone_pct": 25,
-   "website_pct": 12,
-   "hours_pct": 29,
-   "instagram_pct": 6
   }
  },
  "serp": {
@@ -36,8 +29,8 @@
    "ddg": 0
   },
   "klient24.online": {
-   "bing": 22,
-   "ddg": 5
+   "bing": 23,
+   "ddg": 7
   },
   "продвижение кафе Ташкент 2ГИС": {
    "bing": 0,
@@ -60,5 +53,7 @@
    "ddg": 0
   }
  },
- "errors": []
+ "errors": [
+  "scrape cafes_restaurants: The read operation timed out"
+ ]
 }
