@@ -1,12 +1,26 @@
 {
  "date": "2026-12-04",
  "verticals": {
+  "barbershops": {
+   "n": 72,
+   "phone_pct": 15,
+   "website_pct": 3,
+   "hours_pct": 25,
+   "instagram_pct": 1
+  },
   "clinics": {
    "n": 432,
    "phone_pct": 35,
    "website_pct": 16,
    "hours_pct": 35,
    "instagram_pct": 4
+  },
+  "hotels": {
+   "n": 308,
+   "phone_pct": 40,
+   "website_pct": 29,
+   "hours_pct": 24,
+   "instagram_pct": 6
   },
   "cafes_restaurants": {
    "n": 1668,
@@ -22,7 +36,7 @@
    "ddg": 2
   },
   "klient24.online": {
-   "bing": 26,
+   "bing": 22,
    "ddg": 7
   },
   "продвижение кафе Ташкент 2ГИС": {
@@ -46,8 +60,5 @@
    "ddg": 0
   }
  },
- "errors": [
-  "scrape barbershops: Expecting value: line 1 column 1 (char 0)",
-  "scrape hotels: Expecting value: line 1 column 1 (char 0)"
- ]
+ "errors": []
 }
