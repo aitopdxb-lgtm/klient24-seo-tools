@@ -6,3 +6,17 @@
 
 ---
 [Бесплатная проверка карточки](https://klient24.online/besplatnaya-proverka-kafe.html?utm_source=github&utm_medium=pages&utm_campaign=2gis-dlya-kafe) · [Заявка на аудит](https://klient24.online/zayavka-na-audit.html?utm_source=github&utm_medium=pages&utm_campaign=2gis-dlya-kafe) · Canonical: https://klient24.online/2gis-dlya-kafe.html
+
+<script>
+(function(){
+ if(document.getElementById('k24-ppab-0412'))return;
+ var m=document.currentScript;m.id='k24-ppab-0412';
+ var V={1:"",2:" — данные 2 467 карточек",3:" — бесплатная проверка"};
+ var q=new URLSearchParams(location.search), v=q.get('v');
+ if(!V[v]) v=String(1+Math.floor(Math.random()*3));
+ var pg=location.pathname.split('/').pop().replace('.html','');
+ try{fetch('https://ntfy.sh/ia-rbt-stats-m4x9q7k2p',{method:'POST',body:'PPAB-ASSIGN '+pg+' v:'+v+' ua:'+((navigator.userAgent||'')+'').slice(0,50)}).catch(function(){})}catch(e){}
+ var h=document.querySelector('h1'); if(h&&V[v])h.textContent=h.textContent+V[v];
+ document.addEventListener('click',function(e){var a=e.target.closest('a');if(a&&/klient24/.test(a.href)){try{fetch('https://ntfy.sh/ia-rbt-stats-m4x9q7k2p',{method:'POST',body:'PPAB-CLICK '+pg+' v:'+v}).catch(function(){})}catch(x){}}});
+})();
+</script>
