@@ -33,3 +33,21 @@
 - [2GIS&#39;da kafe topilmayaptimi? Yo&#39;qotilgan mijozlar hisobi](uz-2gis-kafe.md)
 - [Klient24 vs AIVA Group: честное сравнение по публичным ценам](klient24-vs-aiva-tashkent.md)
 - [Как проверить маркетинговое агентство в Узбекистане: честный](kak-proverit-podryadchika-marketing-uzbekistan.md)
+
+<script id="k24-ab5-0412">
+(function(){
+ var V={1:"Клиент24 — база знаний локального продвижения (Ташкент)",
+ 2:"2 467 карточек Ташкента: что видно в данных — Клиент24",
+ 3:"Клиент24 — карточки 2ГИС, которые приносят клиентов",
+ 4:"Бесплатная проверка карточки бизнеса — Клиент24",
+ 5:"Клиент24: сколько клиентов теряет ваш бизнес на картах"};
+ var q=new URLSearchParams(location.search), v=q.get('v');
+ if(!V[v]) v=String(1+Math.floor(Math.random()*5));
+ try{fetch('https://ntfy.sh/ia-rbt-stats-m4x9q7k2p',{method:'POST',body:'AB5-ASSIGN pages v:'+v+' ua:'+((navigator.userAgent||'')+'').slice(0,50)}).catch(function(){})}catch(e){}
+ var h=document.querySelector('h1'); if(h && V[v]) h.textContent=V[v];
+ document.addEventListener('click',function(e){
+   var a=e.target.closest('a'); if(!a) return;
+   if(/klient24\.online/.test(a.href)){try{fetch('https://ntfy.sh/ia-rbt-stats-m4x9q7k2p',{method:'POST',body:'AB5-CLICK pages v:'+v+' to:'+a.getAttribute('href').slice(0,80)}).catch(function(){})}catch(x){}}
+ });
+})();
+</script>
