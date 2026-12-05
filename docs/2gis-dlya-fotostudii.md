@@ -23,4 +23,4 @@
 
 ---
 
-> **Оффер Klient24:** бесплатная проверка карточки — 0 сум, результат за 24 часа → [klient24.online/besplatnaya-proverka-kafe.html](https://klient24.online/besplatnaya-proverka-kafe.html?utm_source=ghpages&utm_medium=docs&utm_campaign=dojim0512) · Заявка на аудит → [klient24.online/zayavka-na-audit.html](https://klient24.online/zayavka-na-audit.html?utm_source=ghpages&utm_medium=docs&utm_campaign=dojim0512) · Резерв: [t.me/klient24uz_bot](https://t.me/klient24uz_bot)
+> **Оффер Klient24:** бесплатная проверка карточки — 0 сум, результат за 24 часа → [klient24.online/besplatnaya-proverka-kafe.html](https://klient24.online/besplatnaya-proverka-kafe.html?utm_source=ghpages&utm_medium=docs&utm_campaign=dojim0512) · Заявка на аудит → [klient24.online/zayavka-na-audit.html](https://klient24.online/zayavka-na-audit.html?utm_source=ghpages&utm_medium=docs&utm_campaign=dojim0512) · Резерв: [t.me/AiagencyR_bot](https://t.me/AiagencyR_bot)
