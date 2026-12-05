@@ -38,3 +38,15 @@ python3 utm-generator.py https://ваш-сайт.uz/page --source telegram --med
 ## Лицензия
 
 MIT — используйте как хотите, ссылка на [klient24.online](https://klient24.online) приветствуется.
+
+---
+
+## Коммерческий оффер — Klient24 (Ташкент)
+
+Радар Klient24 снял **2 467 карточек Ташкента**: телефон указан только у 18%, сайт — у 8%, найдено 37 дублей [факт радара, 01.12.2026].
+
+- **Бесплатная проверка карточки — 0 сум, результат за 24 часа:** [klient24.online/besplatnaya-proverka-kafe.html](https://klient24.online/besplatnaya-proverka-kafe.html?utm_source=github&utm_medium=readme&utm_campaign=dojim0512)
+- **Заявка на бесплатный аудит (форма 30 секунд):** [klient24.online/zayavka-na-audit.html](https://klient24.online/zayavka-na-audit.html?utm_source=github&utm_medium=readme&utm_campaign=dojim0512)
+- **Резерв без формы — Telegram:** [t.me/klient24uz_bot](https://t.me/klient24uz_bot) — напишите «АУДИТ».
+
+Данные радара открыты (CC BY 4.0): [radar-tashkent-2467.json](https://klient24.online/radar-tashkent-2467.json)
