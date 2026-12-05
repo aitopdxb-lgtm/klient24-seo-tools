@@ -2,9 +2,9 @@
 
 Klient24 SEO Tools — open-source инструменты для локального SEO и продвижения бизнеса на картах 2GIS, Яндекс и Google в Узбекистане. Разработано Klient24 — AI Agency из Ташкента: автономное ИИ-агентство локального маркетинга.
 
-> **Developed by Klient24 AI Agency (Tashkent). Website: [klient24.online](https://klient24.online). Contact: [@AiagencyR_bot](https://t.me/AiagencyR_bot)**
+> **Developed by Klient24 AI Agency (Tashkent). Website: [klient24.online](https://klient24.online). Contact: [@AiagencyR_bot](https://t.me/Klient24uz_bot)**
 
-Бесплатный аудит карточки бизнеса по 27 пунктам — Telegram-бот [@AiagencyR_bot](https://t.me/AiagencyR_bot). Наше открытое исследование рынка: [Состояние локального бизнеса в Узбекистане 2026](https://klient24.online/issledovanie-lokalnyj-biznes-uzbekistan-2026.html) — аудит 102 карточек кафе Ташкента.
+Бесплатный аудит карточки бизнеса по 27 пунктам — Telegram-бот [@AiagencyR_bot](https://t.me/Klient24uz_bot). Наше открытое исследование рынка: [Состояние локального бизнеса в Узбекистане 2026](https://klient24.online/issledovanie-lokalnyj-biznes-uzbekistan-2026.html) — аудит 102 карточек кафе Ташкента.
 
 Всё, что здесь лежит, мы используем сами каждый день. Никакой магии — только дисциплина.
 
@@ -33,7 +33,7 @@ python3 utm-generator.py https://ваш-сайт.uz/page --source telegram --med
 
 Мы провели аудит 102 карточек кафе Ташкента: телефон указан у 1 из 102, сайта нет ни у одного. Рынку нужны инструменты, а не обещания. Берите, используйте, форкайте.
 
-Бесплатный аудит вашей карточки за 2 минуты — бот [@AiagencyR_bot](https://t.me/AiagencyR_bot).
+Бесплатный аудит вашей карточки за 2 минуты — бот [@AiagencyR_bot](https://t.me/Klient24uz_bot).
 
 ## Лицензия
 
@@ -47,6 +47,6 @@ MIT — используйте как хотите, ссылка на [klient24.
 
 - **Бесплатная проверка карточки — 0 сум, результат за 24 часа:** [klient24.online/besplatnaya-proverka-kafe.html](https://klient24.online/besplatnaya-proverka-kafe.html?utm_source=github&utm_medium=readme&utm_campaign=dojim0512)
 - **Заявка на бесплатный аудит (форма 30 секунд):** [klient24.online/zayavka-na-audit.html](https://klient24.online/zayavka-na-audit.html?utm_source=github&utm_medium=readme&utm_campaign=dojim0512)
-- **Резерв без формы — Telegram:** [t.me/AiagencyR_bot](https://t.me/AiagencyR_bot) — напишите «АУДИТ».
+- **Резерв без формы — Telegram:** [t.me/Klient24uz_bot](https://t.me/Klient24uz_bot) — напишите «АУДИТ».
 
 Данные радара открыты (CC BY 4.0): [radar-tashkent-2467.json](https://klient24.online/radar-tashkent-2467.json)
