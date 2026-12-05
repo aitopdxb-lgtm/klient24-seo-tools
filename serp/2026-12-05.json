@@ -8,13 +8,6 @@
    "hours_pct": 25,
    "instagram_pct": 1
   },
-  "clinics": {
-   "n": 432,
-   "phone_pct": 35,
-   "website_pct": 16,
-   "hours_pct": 35,
-   "instagram_pct": 4
-  },
   "hotels": {
    "n": 308,
    "phone_pct": 40,
@@ -32,11 +25,11 @@
  },
  "serp": {
   "Клиент24 Ташкент": {
-   "bing": 0,
+   "bing": 6,
    "ddg": 4
   },
   "klient24.online": {
-   "bing": 22,
+   "bing": 29,
    "ddg": 9
   },
   "продвижение кафе Ташкент 2ГИС": {
@@ -60,5 +53,7 @@
    "ddg": 0
   }
  },
- "errors": []
+ "errors": [
+  "scrape clinics: Expecting value: line 1 column 1 (char 0)"
+ ]
 }
