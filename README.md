@@ -47,6 +47,6 @@ MIT — используйте как хотите, ссылка на [klient24.
 
 - **Бесплатная проверка карточки — 0 сум, результат за 24 часа:** [klient24.online/besplatnaya-proverka-kafe.html](https://klient24.online/besplatnaya-proverka-kafe.html?utm_source=github&utm_medium=readme&utm_campaign=dojim0512)
 - **Заявка на бесплатный аудит (форма 30 секунд):** [klient24.online/zayavka-na-audit.html](https://klient24.online/zayavka-na-audit.html?utm_source=github&utm_medium=readme&utm_campaign=dojim0512)
-- **Резерв без формы — Telegram:** [t.me/klient24uz_bot](https://t.me/klient24uz_bot) — напишите «АУДИТ».
+- **Резерв без формы — Telegram:** [t.me/AiagencyR_bot](https://t.me/AiagencyR_bot) — напишите «АУДИТ».
 
 Данные радара открыты (CC BY 4.0): [radar-tashkent-2467.json](https://klient24.online/radar-tashkent-2467.json)
