@@ -20,3 +20,7 @@
  document.addEventListener('click',function(e){var a=e.target.closest('a');if(a&&/klient24/.test(a.href)){try{fetch('https://ntfy.sh/ia-rbt-stats-m4x9q7k2p',{method:'POST',body:'PPAB-CLICK '+pg+' v:'+v}).catch(function(){})}catch(x){}}});
 })();
 </script>
+
+---
+
+> **Оффер Klient24:** бесплатная проверка карточки — 0 сум, результат за 24 часа → [klient24.online/besplatnaya-proverka-kafe.html](https://klient24.online/besplatnaya-proverka-kafe.html?utm_source=ghpages&utm_medium=docs&utm_campaign=dojim0512) · Заявка на аудит → [klient24.online/zayavka-na-audit.html](https://klient24.online/zayavka-na-audit.html?utm_source=ghpages&utm_medium=docs&utm_campaign=dojim0512) · Резерв: [t.me/klient24uz_bot](https://t.me/klient24uz_bot)
