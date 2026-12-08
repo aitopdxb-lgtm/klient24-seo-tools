@@ -8,11 +8,11 @@
    "hours_pct": 35,
    "instagram_pct": 4
   },
-  "hotels": {
-   "n": 308,
-   "phone_pct": 40,
-   "website_pct": 29,
-   "hours_pct": 24,
+  "cafes_restaurants": {
+   "n": 1668,
+   "phone_pct": 25,
+   "website_pct": 12,
+   "hours_pct": 29,
    "instagram_pct": 6
   }
  },
@@ -22,7 +22,7 @@
    "ddg": 4
   },
   "klient24.online": {
-   "bing": 22,
+   "bing": 29,
    "ddg": 9
   },
   "продвижение кафе Ташкент 2ГИС": {
@@ -48,6 +48,6 @@
  },
  "errors": [
   "scrape barbershops: Expecting value: line 1 column 1 (char 0)",
-  "scrape cafes_restaurants: Expecting value: line 1 column 1 (char 0)"
+  "scrape hotels: Expecting value: line 1 column 1 (char 0)"
  ]
 }
