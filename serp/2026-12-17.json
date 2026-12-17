@@ -14,18 +14,11 @@
    "website_pct": 29,
    "hours_pct": 24,
    "instagram_pct": 6
-  },
-  "cafes_restaurants": {
-   "n": 1667,
-   "phone_pct": 24,
-   "website_pct": 12,
-   "hours_pct": 29,
-   "instagram_pct": 6
   }
  },
  "serp": {
   "Клиент24 Ташкент": {
-   "bing": 3,
+   "bing": 0,
    "ddg": 2
   },
   "klient24.online": {
@@ -54,6 +47,7 @@
   }
  },
  "errors": [
-  "scrape clinics: Expecting value: line 1 column 1 (char 0)"
+  "scrape clinics: Expecting value: line 1 column 1 (char 0)",
+  "scrape cafes_restaurants: Expecting value: line 1 column 1 (char 0)"
  ]
 }
