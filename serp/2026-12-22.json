@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-22",
+ "verticals": {
+  "barbershops": {
+   "n": 72,
+   "phone_pct": 15,
+   "website_pct": 3,
+   "hours_pct": 25,
+   "instagram_pct": 1
+  },
+  "clinics": {
+   "n": 434,
+   "phone_pct": 35,
+   "website_pct": 16,
+   "hours_pct": 35,
+   "instagram_pct": 4
+  }
+ },
+ "serp": {
+  "Клиент24 Ташкент": {
+   "bing": 0,
+   "ddg": 4
+  },
+  "klient24.online": {
+   "bing": 29,
+   "ddg": 9
+  },
+  "продвижение кафе Ташкент 2ГИС": {
+   "bing": 0,
+   "ddg": 4
+  },
+  "продвижение стоматологии Ташкент": {
+   "bing": 0,
+   "ddg": 0
+  },
+  "вывод на карты Ташкент цена": {
+   "bing": 0,
+   "ddg": 0
+  },
+  "GEO продвижение Узбекистан": {
+   "bing": 0,
+   "ddg": 0
+  },
+  "кафе у метро Ташкент": {
+   "bing": 0,
+   "ddg": 0
+  }
+ },
+ "errors": [
+  "scrape hotels: Expecting value: line 1 column 1 (char 0)",
+  "scrape cafes_restaurants: Expecting value: line 1 column 1 (char 0)"
+ ]
+}
