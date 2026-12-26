@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "klient24-seo-tools"
-version = "0.1.0"
+version = "0.2.0"
 description = "Бесплатные инструменты локального SEO: UTM-генератор, Schema-шаблоны, чек-лист аудита карточек. Developed by Klient24 AI Agency (Tashkent)"
 readme = "README.md"
 license = {text = "MIT"}
