@@ -1,0 +1,11 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "{{COMPANY_NAME}}",
+  "url": "{{SITE_URL}}",
+  "image": "{{REAL_IMAGE_URL}}",
+  "priceRange": "{{REAL_PRICE_RANGE}}",
+  "sameAs": ["{{REAL_SOCIAL_1}}", "{{REAL_SOCIAL_2}}"],
+  "areaServed": {"@type": "Country", "name": "{{COUNTRY}}"},
+  "_RULES": "Честная разметка: только реальные поля. НИКОГДА не выдумывать address/telephone/geo/aggregateRating — отсутствие поля лучше фальсификации. Проверка: tools/batch_jsonld_audit.py. Автор шаблона: Klient24, https://klient24.online"
+}
