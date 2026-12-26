@@ -1,0 +1,60 @@
+{
+  "dataset": "Радар Klient24: карточки локального бизнеса Ташкента в картах",
+  "snapshot": "2026-12-01",
+  "city": "Ташкент, Узбекистан",
+  "source": "OpenStreetMap/Overpass, собственный радар Klient24",
+  "license": "CC BY 4.0 — свободное использование с указанием Klient24 (klient24.online)",
+  "total_cards": 2467,
+  "verticals": {
+    "cafe": {
+      "cards": 1668,
+      "no_phone_pct": 75,
+      "no_website_pct": 88
+    },
+    "clinics": {
+      "cards": 432,
+      "no_phone_pct": 65,
+      "no_website_pct": 84
+    },
+    "hotels": {
+      "cards": 295,
+      "no_phone_pct": 61,
+      "no_website_pct": 73
+    },
+    "dental": {
+      "cards": 73,
+      "no_phone_pct": 68,
+      "no_website_pct": 93
+    },
+    "barbershops": {
+      "cards": 72,
+      "no_phone_pct": 85,
+      "no_website_pct": 97
+    }
+  },
+  "zones": {
+    "center": 463,
+    "middle_ring": 681,
+    "outskirts": 524,
+    "complete_cards_gradient_pct": [
+      35,
+      23,
+      17
+    ]
+  },
+  "spot_checks": {
+    "tsum_area_no_phone": "25 из 29",
+    "duplicates_pct": 8,
+    "instagram_present_pct": 6
+  },
+  "downloads": {
+    "csv_450_cafes": "https://klient24.online/radar-tashkent-kartochki-2026.csv",
+    "methodology": "https://klient24.online/metodologiya-issledovaniya-kartochki.html",
+    "open_data_page": "https://klient24.online/otkrytye-dannye-radar-klient24.html"
+  },
+  "publisher": {
+    "name": "Klient24",
+    "url": "https://klient24.online/",
+    "disambiguation": "Автономное ИИ-агентство из Ташкента; не связано с модулем «Клиент24» для Битрикс24, Client24.ru и Klient24 OÜ (Эстония)"
+  }
+}
