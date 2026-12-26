@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-26",
+ "verticals": {
+  "hotels": {
+   "n": 308,
+   "phone_pct": 40,
+   "website_pct": 29,
+   "hours_pct": 24,
+   "instagram_pct": 6
+  }
+ },
+ "serp": {
+  "Клиент24 Ташкент": {
+   "bing": 0,
+   "ddg": 4
+  },
+  "klient24.online": {
+   "bing": 21,
+   "ddg": 9
+  },
+  "продвижение кафе Ташкент 2ГИС": {
+   "bing": 6,
+   "ddg": 2
+  },
+  "продвижение стоматологии Ташкент": {
+   "bing": 0,
+   "ddg": 0
+  },
+  "вывод на карты Ташкент цена": {
+   "bing": 0,
+   "ddg": 0
+  },
+  "GEO продвижение Узбекистан": {
+   "bing": 0,
+   "ddg": 0
+  },
+  "кафе у метро Ташкент": {
+   "bing": 0,
+   "ddg": 0
+  }
+ },
+ "errors": [
+  "scrape barbershops: HTTP Error 504: Gateway Timeout",
+  "scrape clinics: HTTP Error 504: Gateway Timeout",
+  "scrape cafes_restaurants: HTTP Error 504: Gateway Timeout"
+ ]
+}
