@@ -1,7 +1,7 @@
 {
   "sitemap": "https://klient24.online/sitemap-articles.xml",
   "pages": 30,
-  "avg_score": 43.7,
+  "avg_score": 46.3,
   "results": [
     {
       "url": "https://klient24.online/",
@@ -66,14 +66,12 @@
     {
       "url": "https://klient24.online/zayavka-na-audit.html",
       "type": "Organization",
-      "score": 40,
+      "score": 60,
       "holes": [
         "telephone",
         "openingHours",
         "geo",
-        "aggregateRating",
-        "image",
-        "priceRange"
+        "aggregateRating"
       ],
       "sameAs": [
         "https://t.me/klient24_uz",
@@ -85,15 +83,13 @@
     {
       "url": "https://klient24.online/besplatnaya-proverka-kafe.html",
       "type": "Organization",
-      "score": 30,
+      "score": 50,
       "holes": [
         "address",
         "telephone",
         "openingHours",
         "geo",
-        "aggregateRating",
-        "image",
-        "priceRange"
+        "aggregateRating"
       ],
       "sameAs": [
         "https://codeberg.org/klient24/klient24-seo-tools",
@@ -124,15 +120,13 @@
     {
       "url": "https://klient24.online/2gis-tugis-matrica-optimizacii-kartochki.html",
       "type": "Organization",
-      "score": 30,
+      "score": 50,
       "holes": [
         "address",
         "telephone",
         "openingHours",
         "geo",
-        "aggregateRating",
-        "image",
-        "priceRange"
+        "aggregateRating"
       ],
       "sameAs": [
         "https://codeberg.org/klient24/klient24-seo-tools",
@@ -543,15 +537,13 @@
     {
       "url": "https://klient24.online/uz-2gis-kafe.html",
       "type": "Organization",
-      "score": 30,
+      "score": 50,
       "holes": [
         "address",
         "telephone",
         "openingHours",
         "geo",
-        "aggregateRating",
-        "image",
-        "priceRange"
+        "aggregateRating"
       ],
       "sameAs": [
         "https://github.com/aitopdxb-lgtm/klient24-seo-tools",
