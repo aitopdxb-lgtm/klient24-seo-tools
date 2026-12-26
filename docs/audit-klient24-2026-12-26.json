@@ -1,7 +1,7 @@
 {
   "sitemap": "https://klient24.online/sitemap-articles.xml",
   "pages": 30,
-  "avg_score": 23.0,
+  "avg_score": 29.7,
   "results": [
     {
       "url": "https://klient24.online/",
@@ -146,52 +146,67 @@
     {
       "url": "https://klient24.online/telegram-klienty-i-lidy-dlya-biznesa-tashkent.html",
       "type": "Organization",
-      "score": 20,
+      "score": 30,
       "holes": [
         "address",
         "telephone",
         "openingHours",
         "geo",
-        "sameAs",
         "aggregateRating",
         "image",
         "priceRange"
       ],
-      "sameAs": [],
+      "sameAs": [
+        "https://t.me/klient24_uz",
+        "https://t.me/AiagencyR_bot",
+        "https://t.me/Klient24uz_bot",
+        "https://codeberg.org/klient24/pages",
+        "https://github.com/aitopdxb-lgtm/klient24-seo-tools"
+      ],
       "nested": true
     },
     {
       "url": "https://klient24.online/srez-2467-kartochek-01-12.html",
       "type": "Organization",
-      "score": 20,
+      "score": 30,
       "holes": [
         "address",
         "telephone",
         "openingHours",
         "geo",
-        "sameAs",
         "aggregateRating",
         "image",
         "priceRange"
       ],
-      "sameAs": [],
+      "sameAs": [
+        "https://t.me/klient24_uz",
+        "https://t.me/AiagencyR_bot",
+        "https://t.me/Klient24uz_bot",
+        "https://codeberg.org/klient24/pages",
+        "https://github.com/aitopdxb-lgtm/klient24-seo-tools"
+      ],
       "nested": true
     },
     {
       "url": "https://klient24.online/klient24-vs-seo-agentstva-tashkent.html",
       "type": "Organization",
-      "score": 20,
+      "score": 30,
       "holes": [
         "address",
         "telephone",
         "openingHours",
         "geo",
-        "sameAs",
         "aggregateRating",
         "image",
         "priceRange"
       ],
-      "sameAs": [],
+      "sameAs": [
+        "https://t.me/klient24_uz",
+        "https://t.me/AiagencyR_bot",
+        "https://t.me/Klient24uz_bot",
+        "https://codeberg.org/klient24/pages",
+        "https://github.com/aitopdxb-lgtm/klient24-seo-tools"
+      ],
       "nested": true
     },
     {
@@ -455,88 +470,113 @@
     },
     {
       "url": "https://klient24.online/lidogeneraciya-kafe.html",
-      "type": null,
-      "score": 0,
+      "type": "Organization",
+      "score": 30,
       "holes": [
-        "name",
         "address",
         "telephone",
         "openingHours",
         "geo",
-        "sameAs",
         "aggregateRating",
         "image",
-        "url",
         "priceRange"
-      ]
+      ],
+      "sameAs": [
+        "https://t.me/klient24_uz",
+        "https://t.me/AiagencyR_bot",
+        "https://t.me/Klient24uz_bot",
+        "https://codeberg.org/klient24/pages",
+        "https://github.com/aitopdxb-lgtm/klient24-seo-tools"
+      ],
+      "nested": true
     },
     {
       "url": "https://klient24.online/lidogeneraciya-stomatologii.html",
-      "type": null,
-      "score": 0,
+      "type": "Organization",
+      "score": 30,
       "holes": [
-        "name",
         "address",
         "telephone",
         "openingHours",
         "geo",
-        "sameAs",
         "aggregateRating",
         "image",
-        "url",
         "priceRange"
-      ]
+      ],
+      "sameAs": [
+        "https://t.me/klient24_uz",
+        "https://t.me/AiagencyR_bot",
+        "https://t.me/Klient24uz_bot",
+        "https://codeberg.org/klient24/pages",
+        "https://github.com/aitopdxb-lgtm/klient24-seo-tools"
+      ],
+      "nested": true
     },
     {
       "url": "https://klient24.online/lidogeneraciya-oteli.html",
-      "type": null,
-      "score": 0,
+      "type": "Organization",
+      "score": 30,
       "holes": [
-        "name",
         "address",
         "telephone",
         "openingHours",
         "geo",
-        "sameAs",
         "aggregateRating",
         "image",
-        "url",
         "priceRange"
-      ]
+      ],
+      "sameAs": [
+        "https://t.me/klient24_uz",
+        "https://t.me/AiagencyR_bot",
+        "https://t.me/Klient24uz_bot",
+        "https://codeberg.org/klient24/pages",
+        "https://github.com/aitopdxb-lgtm/klient24-seo-tools"
+      ],
+      "nested": true
     },
     {
       "url": "https://klient24.online/en-lidogeneraciya-buhgalterskie-uslugi.html",
-      "type": null,
-      "score": 0,
+      "type": "Organization",
+      "score": 30,
       "holes": [
-        "name",
         "address",
         "telephone",
         "openingHours",
         "geo",
-        "sameAs",
         "aggregateRating",
         "image",
-        "url",
         "priceRange"
-      ]
+      ],
+      "sameAs": [
+        "https://t.me/klient24_uz",
+        "https://t.me/AiagencyR_bot",
+        "https://t.me/Klient24uz_bot",
+        "https://codeberg.org/klient24/pages",
+        "https://github.com/aitopdxb-lgtm/klient24-seo-tools"
+      ],
+      "nested": true
     },
     {
       "url": "https://klient24.online/en-lidogeneraciya-dizayn-interera.html",
-      "type": null,
-      "score": 0,
+      "type": "Organization",
+      "score": 30,
       "holes": [
-        "name",
         "address",
         "telephone",
         "openingHours",
         "geo",
-        "sameAs",
         "aggregateRating",
         "image",
-        "url",
         "priceRange"
-      ]
+      ],
+      "sameAs": [
+        "https://t.me/klient24_uz",
+        "https://t.me/AiagencyR_bot",
+        "https://t.me/Klient24uz_bot",
+        "https://codeberg.org/klient24/pages",
+        "https://github.com/aitopdxb-lgtm/klient24-seo-tools"
+      ],
+      "nested": true
     },
     {
       "url": "https://klient24.online/uz-2gis-kafe.html",
@@ -563,35 +603,45 @@
     {
       "url": "https://klient24.online/klient24-vs-aiva-tashkent.html",
       "type": "Organization",
-      "score": 20,
+      "score": 30,
       "holes": [
         "address",
         "telephone",
         "openingHours",
         "geo",
-        "sameAs",
         "aggregateRating",
         "image",
         "priceRange"
       ],
-      "sameAs": [],
+      "sameAs": [
+        "https://t.me/klient24_uz",
+        "https://t.me/AiagencyR_bot",
+        "https://t.me/Klient24uz_bot",
+        "https://codeberg.org/klient24/pages",
+        "https://github.com/aitopdxb-lgtm/klient24-seo-tools"
+      ],
       "nested": true
     },
     {
       "url": "https://klient24.online/kak-proverit-podryadchika-marketing-uzbekistan.html",
       "type": "Organization",
-      "score": 20,
+      "score": 30,
       "holes": [
         "address",
         "telephone",
         "openingHours",
         "geo",
-        "sameAs",
         "aggregateRating",
         "image",
         "priceRange"
       ],
-      "sameAs": [],
+      "sameAs": [
+        "https://t.me/klient24_uz",
+        "https://t.me/AiagencyR_bot",
+        "https://t.me/Klient24uz_bot",
+        "https://codeberg.org/klient24/pages",
+        "https://github.com/aitopdxb-lgtm/klient24-seo-tools"
+      ],
       "nested": true
     }
   ],
