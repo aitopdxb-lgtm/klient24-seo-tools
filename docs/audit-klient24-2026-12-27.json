@@ -1,7 +1,7 @@
 {
   "sitemap": "https://klient24.online/sitemap-articles.xml",
   "pages": 30,
-  "avg_score": 58.7,
+  "avg_score": 59.7,
   "results": [
     {
       "url": "https://klient24.online/",
@@ -512,11 +512,10 @@
     {
       "url": "https://klient24.online/uz-2gis-kafe.html",
       "type": "Organization",
-      "score": 50,
+      "score": 60,
       "holes": [
         "address",
         "telephone",
-        "openingHours",
         "geo",
         "aggregateRating"
       ],
@@ -532,11 +531,10 @@
     {
       "url": "https://klient24.online/klient24-vs-aiva-tashkent.html",
       "type": "Organization",
-      "score": 50,
+      "score": 60,
       "holes": [
         "address",
         "telephone",
-        "openingHours",
         "geo",
         "aggregateRating"
       ],
@@ -552,11 +550,10 @@
     {
       "url": "https://klient24.online/kak-proverit-podryadchika-marketing-uzbekistan.html",
       "type": "Organization",
-      "score": 50,
+      "score": 60,
       "holes": [
         "address",
         "telephone",
-        "openingHours",
         "geo",
         "aggregateRating"
       ],
