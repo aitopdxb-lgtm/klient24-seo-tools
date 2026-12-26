@@ -36,7 +36,10 @@ def main():
     bad = 0
     for v in sys.argv[2:]:
         url, code, loc = check(base, v)
-        ok = code in (301, 308) and loc and loc.rstrip("/") == base.rstrip("/")
+        norm = loc
+        if norm and norm.startswith("//"):
+            norm = "https:" + norm  # protocol-relative Location is valid (RFC 7231)
+        ok = code in (301, 308) and norm and norm.rstrip("/") == base.rstrip("/")
         if not ok:
             bad += 1
         print(f"{'OK ' if ok else 'BAD'} {url} -> {code} {loc or ''}")
