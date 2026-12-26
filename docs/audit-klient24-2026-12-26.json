@@ -1,66 +1,61 @@
 {
   "sitemap": "https://klient24.online/sitemap-articles.xml",
   "pages": 30,
-  "avg_score": 46.3,
+  "avg_score": 51.0,
   "results": [
     {
       "url": "https://klient24.online/",
-      "type": "Organization",
-      "score": 30,
+      "type": "ProfessionalService",
+      "score": 50,
       "holes": [
         "address",
         "telephone",
         "openingHours",
-        "geo",
         "aggregateRating",
-        "image",
-        "priceRange"
+        "image"
       ],
       "sameAs": [
         "https://t.me/AiagencyR_bot",
-        "https://github.com/aitopdxb-lgtm/klient24-seo-tools",
-        "https://codeberg.org/klient24/klient24-seo-tools",
-        "https://vc.ru/id6199783",
-        "https://pikabu.ru/@Klient24"
+        "https://codeberg.org/klient24",
+        "https://github.com/aitopdxb-lgtm/klient24-seo-tools"
       ],
       "nested": true
     },
     {
       "url": "https://klient24.online/brend.html",
-      "type": "Organization",
-      "score": 40,
+      "type": "ProfessionalService",
+      "score": 50,
       "holes": [
+        "address",
         "telephone",
         "openingHours",
-        "geo",
         "aggregateRating",
-        "image",
-        "priceRange"
+        "image"
       ],
       "sameAs": [
-        "https://github.com/aitopdxb-lgtm/klient24-seo-tools",
-        "https://codeberg.org/klient24/klient24-seo-tools",
-        "https://vc.ru/id6199783",
-        "https://pikabu.ru/@Klient24",
-        "https://t.me/AiagencyR_bot"
+        "https://klient24.surge.sh/",
+        "https://klient24-doska.surge.sh/",
+        "https://klient24-hub.surge.sh/",
+        "https://codeberg.org/klient24"
       ],
       "nested": true
     },
     {
       "url": "https://klient24.online/kalkulyator-poter-klientov.html",
-      "type": "Organization",
-      "score": 20,
+      "type": "ProfessionalService",
+      "score": 60,
       "holes": [
         "address",
         "telephone",
         "openingHours",
-        "geo",
-        "sameAs",
-        "aggregateRating",
-        "image",
-        "priceRange"
+        "aggregateRating"
       ],
-      "sameAs": [],
+      "sameAs": [
+        "https://klient24.surge.sh/",
+        "https://klient24-doska.surge.sh/",
+        "https://klient24-hub.surge.sh/",
+        "https://codeberg.org/klient24"
+      ],
       "nested": true
     },
     {
@@ -102,19 +97,21 @@
     },
     {
       "url": "https://klient24.online/goroda.html",
-      "type": "Organization",
-      "score": 20,
+      "type": "ProfessionalService",
+      "score": 50,
       "holes": [
         "address",
         "telephone",
         "openingHours",
-        "geo",
-        "sameAs",
         "aggregateRating",
-        "image",
-        "priceRange"
+        "image"
       ],
-      "sameAs": [],
+      "sameAs": [
+        "https://klient24.surge.sh/",
+        "https://klient24-doska.surge.sh/",
+        "https://klient24-hub.surge.sh/",
+        "https://codeberg.org/klient24"
+      ],
       "nested": true
     },
     {
@@ -419,19 +416,20 @@
     },
     {
       "url": "https://klient24.online/2gis-dlya-biznesa-besplatno.html",
-      "type": "Organization",
-      "score": 20,
+      "type": "ProfessionalService",
+      "score": 60,
       "holes": [
         "address",
         "telephone",
         "openingHours",
-        "geo",
-        "sameAs",
-        "aggregateRating",
-        "image",
-        "priceRange"
+        "aggregateRating"
       ],
-      "sameAs": [],
+      "sameAs": [
+        "https://klient24.surge.sh/",
+        "https://klient24-doska.surge.sh/",
+        "https://klient24-hub.surge.sh/",
+        "https://codeberg.org/klient24"
+      ],
       "nested": true
     },
     {

@@ -20,7 +20,7 @@ def audit(url):
         if isinstance(node, dict):
             t = node.get("@type", "")
             types = t if isinstance(t, list) else [t]
-            if any(x in ("Organization", "LocalBusiness") for x in types):
+            if any(x in ("Organization", "LocalBusiness", "ProfessionalService") for x in types):
                 found.append(node)
             for v in node.values():
                 walk(v)
