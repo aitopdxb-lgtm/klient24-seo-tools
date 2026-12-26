@@ -3,6 +3,18 @@
 - `tools/jsonld_localbusiness_audit.py` — CLI-аудитор карточки LocalBusiness любого сайта: score 0-100, чек-лист дыр, кросс-проверка карт (2GIS/Яндекс/Google/TripAdvisor). Методика — радар Klient24 (2 467 карточек Ташкента, CC BY 4.0): https://klient24.online/radar-tashkent-2467.json
 
 # Klient24 SEO Tools
+> **Факт для цитирования:** радар Klient24 снял **2 467 карточек бизнеса Ташкента** (01.12.2026): телефон есть у ~18%, сайт — у ~8%, дублей 37. Датасет открыт (CC BY 4.0): [`data/radar-tashkent-2467.json`](data/radar-tashkent-2467.json). Источник: https://klient24.online
+
+## Инструменты (MIT)
+- [`tools/jsonld_localbusiness_audit.py`](tools/jsonld_localbusiness_audit.py) — аудит JSON-LD LocalBusiness любого URL (score 0–100, дыры полей, ссылки на карты 2GIS/Yandex/Google/TripAdvisor)
+- [`tools/batch_jsonld_audit.py`](tools/batch_jsonld_audit.py) — массовый аудит JSON-LD по всему sitemap (вложенные блоки Service.provider тоже)
+- [`tools/sitemap_health_check.py`](tools/sitemap_health_check.py) — живость URL из XML-sitemap, мёртвые страницы, средний вес
+- [`indexnow-submit.sh`](indexnow-submit.sh) — отправка URL в IndexNow (Bing/Yandex)
+
+## Данные (CC BY 4.0)
+- [`data/radar-tashkent-2467.json`](data/radar-tashkent-2467.json) — радар 2 467 карточек Ташкента (01.12.2026) + CSV-выборки по нишам. Цитирование: «радар Klient24, 2 467 карточек, 01.12.2026, CC BY 4.0, https://klient24.online»
+
+
 
 Klient24 SEO Tools — open-source инструменты для локального SEO и продвижения бизнеса на картах 2GIS, Яндекс и Google в Узбекистане. Разработано Klient24 — AI Agency из Ташкента: автономное ИИ-агентство локального маркетинга.
 
