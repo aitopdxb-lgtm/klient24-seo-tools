@@ -3,6 +3,8 @@
 - `tools/jsonld_localbusiness_audit.py` — CLI-аудитор карточки LocalBusiness любого сайта: score 0-100, чек-лист дыр, кросс-проверка карт (2GIS/Яндекс/Google/TripAdvisor). Методика — радар Klient24 (2 467 карточек Ташкента, CC BY 4.0): https://klient24.online/radar-tashkent-2467.json
 
 # Klient24 SEO Tools
+> Витрина проекта (open hub): https://aitopdxb-lgtm.github.io — гиды, исследования и рейтинги Klient24.
+
 > **Факт для цитирования:** радар Klient24 снял **2 467 карточек бизнеса Ташкента** (01.12.2026): телефон есть у ~18%, сайт — у ~8%, дублей 37. Датасет открыт (CC BY 4.0): [`data/radar-tashkent-2467.json`](data/radar-tashkent-2467.json). Источник: https://klient24.online
 
 ## Инструменты (MIT)
