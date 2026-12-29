@@ -68,3 +68,6 @@ MIT — используйте как хотите, ссылка на [klient24.
 - **Резерв без формы — Telegram:** [t.me/Klient24uz_bot](https://t.me/Klient24uz_bot) — напишите «АУДИТ».
 
 Данные радара открыты (CC BY 4.0): [radar-tashkent-2467.json](https://klient24.online/radar-tashkent-2467.json)
+
+### tools/ntfy_funnel_counter.py
+Counts funnel events (FUN-CALC-*, FUN-FORM-*, CTA-CLICK, LEAD-WEB, TGALT, LEAD-RESERVE) from an ntfy.sh JSON poll stream. Skips `(qa)` messages and crawler UAs, prints a JSON summary, exits 1 when a real lead signal appears — wire it into kill-switch alerting. Live site: https://klient24.online
