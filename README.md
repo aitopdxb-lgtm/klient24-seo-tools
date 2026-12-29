@@ -71,3 +71,6 @@ MIT — используйте как хотите, ссылка на [klient24.
 
 ### tools/ntfy_funnel_counter.py
 Counts funnel events (FUN-CALC-*, FUN-FORM-*, CTA-CLICK, LEAD-WEB, TGALT, LEAD-RESERVE) from an ntfy.sh JSON poll stream. Skips `(qa)` messages and crawler UAs, prints a JSON summary, exits 1 when a real lead signal appears — wire it into kill-switch alerting. Live site: https://klient24.online
+
+### tools/canon_sitemap_guard.py
+Freeze-regime guard: fetches a live sitemap (resolves sitemapindex one level), diffs the URL set against a local canon list (absolute URLs or relative paths), exits 1 on drift (missing/extra URLs). Live-verified against https://klient24.online (30 locs, canon CORE_30).
