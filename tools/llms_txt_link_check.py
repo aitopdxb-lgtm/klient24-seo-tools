@@ -18,7 +18,9 @@ import re
 import sys
 import urllib.request
 
+# Markdown links [text](url) and bare URLs (both are common in llms.txt files).
 LINK_RE = re.compile(r"\[[^\]]*\]\((https?://[^)\s]+)\)")
+BARE_RE = re.compile(r"(?<![\"'(=])(https?://[^\s)\]]+)")
 
 
 def fetch(url: str, timeout: int = 30) -> str:
@@ -49,7 +51,7 @@ def main() -> int:
     args = ap.parse_args()
 
     body = fetch(args.llms)
-    links = sorted(set(LINK_RE.findall(body)))
+    links = sorted(set(LINK_RE.findall(body)) | set(BARE_RE.findall(body)))
     results = [{"url": u, "status": check(u)} for u in links]
     bad = [r for r in results if r["status"] != 200]
 
