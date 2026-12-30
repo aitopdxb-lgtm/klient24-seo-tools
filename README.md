@@ -74,3 +74,6 @@ Counts funnel events (FUN-CALC-*, FUN-FORM-*, CTA-CLICK, LEAD-WEB, TGALT, LEAD-R
 
 ### tools/canon_sitemap_guard.py
 Freeze-regime guard: fetches a live sitemap (resolves sitemapindex one level), diffs the URL set against a local canon list (absolute URLs or relative paths), exits 1 on drift (missing/extra URLs). Live-verified against https://klient24.online (30 locs, canon CORE_30).
+
+### tools/robots_ai_crawler_check.py
+Audits robots.txt for AI-crawler access: evaluates explicit groups vs User-agent: * (RFC 9309 longest-match) for GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended, CCBot and more; JSON output, exit 1 if any bot blocked. Live-verified against https://klient24.online (search bots open, training-only bots blocked by design).
