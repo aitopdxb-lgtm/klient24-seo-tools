@@ -55,6 +55,9 @@ def main() -> int:
             continue
         src, expected = line.split()[:2]
         code, location = fetch_status(src)
+        # Normalize scheme-relative Location (//host/path) against the source scheme.
+        if location and location.startswith("//"):
+            location = src.split("://", 1)[0] + ":" + location
         ok = code == 301 and location is not None and location.rstrip("/") == expected.rstrip("/")
         results.append(
             {"source": src, "expected": expected, "code": code, "location": location, "ok": ok}
